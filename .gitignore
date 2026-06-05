@@ -1,0 +1,9 @@
+# Ignore VS Code settings with sensitive tokens
+.vscode/settings.json
+
+# Node modules (if you add any)
+node_modules/
+
+# Environment files
+.env
+.env.local
